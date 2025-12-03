@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= info['name'] %></title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+  <h1>Home Page</h1>
+  <p1><%= info['name'] %></p1><br>
+  <p2><%= info['address'] %></p2><br>
+  <p3><%= info['phone'] %></p3><br>
+  <p4><%= info['isOpen'] == true ? 'Yes we are open!' : 'Sorry, we are closed.' %></p4>
+</body>
+</html>

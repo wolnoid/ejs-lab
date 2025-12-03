@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<%- include('./partials/nav') %>
+<body>
+  <h1>Full Menu</h1>
+  <% const mains = menu.filter(dish => dish.category == 'mains') %>
+  <% const sides = menu.filter(dish => dish.category == 'sides') %>
+  <% const desserts = menu.filter(dish => dish.category == 'desserts') %>
+  <h2>Mains</h2>
+  <% mains.forEach((dish, index)=>{ %>
+    <li>
+      <%= dish.name %><br>
+      $<%= dish.price %><br>
+      Rating: <%= dish.rating %>
+      <% if (dish.rating == 5) {%>
+        <%= "⭐" %>
+      <% } %><br>
+      <%= dish.details %>
+    </li><br>
+  <% }) %>
+  <h2>Sides</h2>
+  <% sides.forEach((dish, index)=>{ %>
+    <li>
+      <%= dish.name %><br>
+      $<%= dish.price %><br>
+      Rating: <%= dish.rating %>
+      <% if (dish.rating == 5) {%>
+        <%= "⭐" %>
+      <% } %><br>
+      <%= dish.details %>
+    </li><br>
+  <% }) %>
+  <h2>Desserts</h2>
+  <% desserts.forEach((dish, index)=>{ %>
+    <li>
+      <%= dish.name %><br>
+      $<%= dish.price %><br>
+      Rating: <%= dish.rating %>
+      <% if (dish.rating == 5) {%>
+        <%= "⭐" %>
+      <% } %><br>
+      <%= dish.details %>
+    </li><br>
+  <% }) %>
+</body>
+</html>
